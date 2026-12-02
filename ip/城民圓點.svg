@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+      <defs><pattern id="dotsA" width="60" height="60" patternUnits="userSpaceOnUse">
+        <ellipse cx="14" cy="16" rx="8" ry="9.5" fill="#00A6A2"/><ellipse cx="44" cy="20" rx="7" ry="8.5" fill="#EE8A2C"/><ellipse cx="28" cy="46" rx="6" ry="7" fill="#FABE00"/>
+      </pattern></defs>
+      <rect width="300" height="200" fill="#FBF6EE"/><rect width="300" height="200" fill="url(#dotsA)"/>
+    </svg>
